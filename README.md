@@ -5,6 +5,10 @@
 
 Spring Boot 앱에 **의존성 한 줄**만 추가하면, 그 앱에 들어온 요청·응답·예외와 앱이 호출한 외부 API를 **앱 안의 대시보드(`/_api-monitor`)**에서 볼 수 있습니다. 연계 테스트 중에 "요청이 어떤 값으로 들어왔는지, 무엇을 응답했는지, 내부에서 어떤 예외가 났는지"를 로그 grep 없이 확인하는 용도입니다.
 
+<p align="center">
+  <img src="docs/images/demo.svg" width="760" alt="build.gradle에 의존성 한 줄을 추가하면 앱의 /_api-monitor 대시보드에 요청, 외부 호출, 예외가 기록되는 과정">
+</p>
+
 ```
 Spring Boot 앱 (+ starter)
  ├─ 들어온 요청/응답 캡처       ─┐
